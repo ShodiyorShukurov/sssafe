@@ -12,7 +12,7 @@
     "@tinymce/tinymce-react": "^5.1.1",
     "antd": "^4.16.6",
     "apexcharts": "^3.27.1",
-    "axios": "^1.7.7",
+    "axios": "^1.18.0",
     "cross-env": "^7.0.3",
     "install": "^0.13.0",
     "react": "^17.0.2",
